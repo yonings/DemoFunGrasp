@@ -1,2 +1,27 @@
-# ignore pycache and its contents
+# Local environments and generated caches
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.venv/
+*.egg-info/
+.DS_Store
+
+# Downloaded object assets and textures (Google Drive, see README) - too large for git
+/assets/textures/
+/assets/union_object_dataset/
+/_dl_assets/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# External dependency cloned with its own .git (pip install -e)
+/IsaacGymEnvs/
+
+# Training/evaluation outputs
+/runs_shadowhand_ppo/
+/isaac_demo/
+/save_data/
+/*_vision_data/
+/wandb/
